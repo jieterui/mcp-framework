@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "file-manager": {
+      "command": "python",
+      "args": [
+        "g:\\1\\idea\\测试开发mcp\\mcp-framework\\server.py"
+      ],
+      "cwd": "g:\\1\\idea\\测试开发mcp\\mcp-framework"
+    }
+  }
+}
